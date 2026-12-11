@@ -1,0 +1,12 @@
+{
+  "name": "sphragis-proof",
+  "version": "1.0.0",
+  "description": "A Sphragis payment signed with two post-quantum signatures (ML-DSA-65 and SLH-DSA-SHA2-128s), and the checks that refuse a tampered copy.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Sphragis",
+  "homepage": "https://sphragis.sbs/proof",
+  "bin": { "sphragis-proof": "proof.mjs" },
+  "scripts": { "start": "node proof.mjs", "test": "node --test" },
+  "engines": { "node": ">=22" }
+}
